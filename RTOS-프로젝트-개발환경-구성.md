@@ -11,6 +11,7 @@ arm-none-eabi-gcc
 ```
 
    
+<br>
 
 #### 디버거 (debugger)
 
@@ -23,6 +24,7 @@ gdb-multiarch
 ```
 
    
+<br>
 
 #### QEMU
 

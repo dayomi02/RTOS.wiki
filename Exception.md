@@ -17,4 +17,19 @@
 
 - Data Abort
 
-  #### 
+  
+<br>
+Armv8 아키텍쳐에서 익셉션을 분류하는 체계는 다음과 같다.
+
+####  Synchronous
+
+- Synchronous
+  - SVC 명령어 실행 (시스템 콜)
+  - Data Abort
+  - Instruction Abort
+  - Misaligned Stack Pointer 접근
+
+- Aynchronous
+  - IRQ Interrupt : 외부 인터럽트
+  - FIQ Interrupt : 외부 인터럽트
+  - Serror : 외부 메모리 데이터 어보트
